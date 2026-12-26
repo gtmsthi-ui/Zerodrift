@@ -110,26 +110,40 @@ def generate_publications_html():
             "body_html": markdown_to_html(body)
         })
 
-    # 2. Collect Posts
+    # 2. Collect Posts (skip repetitive m6_* backlog; surface news_* / auto_news_* first)
     post_files = sorted(glob.glob(os.path.join(POSTS_DIR, "*.md")))
     dispatches = []
+    seen_titles = set()
     for pf in post_files:
+        base = os.path.basename(pf)
+        if base.startswith("m6_"):
+            continue
         meta, body = parse_markdown_file(pf)
-        post_id = meta.get("id", os.path.splitext(os.path.basename(pf))[0])
+        post_id = meta.get("id", os.path.splitext(base)[0])
+        title = meta.get("title", post_id)
+        norm_title = title.strip().lower()
+        if norm_title in seen_titles:
+            continue
+        seen_titles.add(norm_title)
         status = meta.get("status", "queued")
+        slot_date = meta.get("slot", meta.get("scheduled_at", ""))[:10]
+        day_label = f"{meta.get('day', 'Weekly Dispatch')} · {slot_date}" if slot_date else meta.get("day", "Weekly Dispatch")
+        is_news = base.startswith("news_") or base.startswith("auto_news_")
         dispatches.append({
             "id": post_id,
             "type": "dispatch",
-            "title": meta.get("title", post_id),
-            "day": meta.get("day", "Weekly Dispatch"),
+            "title": title,
+            "day": day_label,
             "pillar": meta.get("pillar", "System Architecture"),
-            "score": meta.get("score", "80.0"),
+            "score": meta.get("score", "88.0" if is_news else "80.0"),
             "status": status,
-            "scheduled_at": meta.get("scheduled_at", ""),
+            "scheduled_at": meta.get("scheduled_at", meta.get("slot", "")),
             "buffer_id": meta.get("buffer_post_id", ""),
             "image_url": meta.get("image_url", ""),
-            "body_html": markdown_to_html(body)
+            "body_html": markdown_to_html(body),
+            "is_news": is_news,
         })
+    dispatches.sort(key=lambda d: (0 if d["is_news"] else 1, d["scheduled_at"] or "9999"), reverse=False)
 
     # Render Cards HTML
     wp_cards = []
