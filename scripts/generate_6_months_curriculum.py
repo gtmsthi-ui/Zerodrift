@@ -624,4 +624,6 @@ format: "{p_type}"
     print(f"[+] Successfully authored, formatted, and registered all {len(dates)} posts across 6 months in posts/ and tracker.db!")
 
 if __name__ == "__main__":
-    generate_full_6_months()
+    print("[!] BLOCKED: generate_6_months_curriculum.py only has 24 unique topics and wraps via idx % 24, causing repetition.")
+    print("[!] Use scripts/deploy_ai_news_analysis_posts.py to author fresh, non-repetitive AI news & model comparison posts.")
+    sys.exit(1)
