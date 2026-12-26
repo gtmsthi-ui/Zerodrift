@@ -277,7 +277,7 @@ def generate_publications_html():
     <!-- ==========================================================================
          SYNCHRONIZED ARCHITECTURAL WHITEPAPERS & TECHNICAL DISPATCHES
          ========================================================================== -->
-    <section class="container lazy-reveal" id="whitepapers">
+    <section class="container lazy-reveal revealed" id="whitepapers" style="opacity: 1; transform: none;">
       <div class="section-title">
         <h3>Architectural Whitepapers & Technical Dispatches</h3>
         <p>Peer-reviewed systems engineering research, failure post-mortems, and Staff+ field manuals published by Gautam Sethi.</p>

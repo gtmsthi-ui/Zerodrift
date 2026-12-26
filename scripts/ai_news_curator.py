@@ -387,8 +387,54 @@ def generate_posts(count=1, dry_run=False, schedule_buffer=False, model="gemini-
         print("[!] GEMINI_API_KEY not set — skipping dynamic post synthesis (live feeds verified).")
         return 0
 
+    # Build balanced 3-pillar rotation (AI News, AEM/Edge Web, Staff+ Leadership)
+    balanced_pool = list(candidates)
+    rotational_topics = [
+        {
+            "source": "Adobe Experience League & aem.live",
+            "title": "AEM Edge Delivery Services & Dispatcher Cache Invalidation Tuning (/statfileslevel & /gracePeriod)",
+            "url": "https://www.aem.live/docs/",
+            "published": datetime.date.today().isoformat(),
+            "summary": (
+                "Enterprise AEM & Edge Delivery Services engineering patterns: comparing monolithic JCR rendering "
+                "against vanilla EDS blocks for sub-100ms LCP, tuning Dispatcher /statfileslevel 2+ and /gracePeriod 2 "
+                "to prevent cache-flush storms during author bursts, CDN cache shielding, and Core Web Vitals SLAs."
+            ),
+            "norm_url": normalize_url(f"https://www.aem.live/docs/eds-week-{datetime.date.today().strftime('%Y-%W')}"),
+            "title_hash": sha256_text(f"aem-eds-dispatcher-{datetime.date.today().strftime('%Y-%W')}"),
+            "score": 50,
+        },
+        {
+            "source": "Google SRE Book & AWS Builders' Library",
+            "title": "Staff+ Engineering Leadership: ADRs, Negative Trade-Offs, and Blameless Postmortem Loops",
+            "url": "https://sre.google/sre-book/table-of-contents/",
+            "published": datetime.date.today().isoformat(),
+            "summary": (
+                "Staff+ leadership and architecture governance: writing concise Architecture Decision Records (ADRs) "
+                "that document rejected alternatives and negative consequences, managing technical debt budgets vs "
+                "feature delivery, build-vs-buy frameworks, and running blameless postmortems that reduce repeat incidents."
+            ),
+            "norm_url": normalize_url(f"https://sre.google/sre-book/leadership-week-{datetime.date.today().strftime('%Y-%W')}"),
+            "title_hash": sha256_text(f"staffplus-leadership-{datetime.date.today().strftime('%Y-%W')}"),
+            "score": 50,
+        },
+    ]
+
+    seen_urls = set(ledger.get("seen_urls", []))
+    seen_hashes = set(ledger.get("seen_title_hashes", []))
+    selected_items = []
+    if count >= 3:
+        if candidates:
+            selected_items.append(candidates[0])  # Lane 1: Latest AI News & Model Comparison
+        for rt in rotational_topics:
+            if rt["norm_url"] not in seen_urls and rt["title_hash"] not in seen_hashes:
+                selected_items.append(rt)         # Lane 2: AEM/Edge & Lane 3: Staff+ Leadership
+    for c in balanced_pool:
+        if c not in selected_items:
+            selected_items.append(c)
+
     created = []
-    for idx, item in enumerate(candidates):
+    for idx, item in enumerate(selected_items):
         if len(created) >= count:
             break
         print(f"\n[*] Synthesizing engineering analysis for: {item['title']}")
