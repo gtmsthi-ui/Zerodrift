@@ -18,3 +18,4 @@
 - **[2026-12-26 08:33]** Multi-Region Data Topologies & CRDTs Field Manual (6 Pages) (`Cloud FinOps & Distributed Data`) | Score: 75.0 PASS | File: `pw3_09_multiregion_crdt_handbook.md`
 - **[2026-12-26 08:33]** When Hybrid Search Hurts You: The BM25 Keyword Noise Trap (`Production AI & Harness Architecture`) | Score: 75.0 PASS | File: `pw3_08_when_hybrid_search_hurts_rag.md`
 - **[2026-12-26 08:33]** Why Tokenization Breaks Numbers, Code, and Non-English Text (`Production AI & Harness Architecture`) | Score: 75.0 PASS | File: `pw3_07_why_tokenization_breaks_numbers_and_code.md`
+- **[2026-12-26 08:33]** Anthropic 5.6 Sonnet & Opus: Capabilities vs Access Restrictions (`Production AI & Harness Architecture`) | Score: 56.3 PASS | File: `auto_news_20261226_anthropic-claude-5-6-sonnet-opus-analysi.md`

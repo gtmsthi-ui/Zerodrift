@@ -4,12 +4,13 @@ title: "Anthropic 5.6 Sonnet & Opus: Capabilities vs Access Restrictions"
 pillar: "Production AI & Harness Architecture"
 slot: "2026-12-29T03:00:00.000Z"
 day: "Tuesday"
-status: "queued"
+status: "published"
 format: "image"
 source_name: "Simon Willison"
 source_url: "https://simonwillison.net/2026/Dec/21/claude-5-6/"
 image: "my_account/assets/auto_news_20261226_anthropic-claude-5-6-sonnet-opus-analysi_card.png"
 image_url: "https://raw.githubusercontent.com/gtmsthi-ui/Zerodrift/main/my_account/assets/auto_news_20261226_anthropic-claude-5-6-sonnet-opus-analysi_card.png"
+published_at: "2026-12-26T08:33:50.834576Z"
 ---
 
 Anthropic released Claude Sonnet 5.6 and Claude Opus 5.6, priced identically to their predecessors with a temporary 2x usage limit and free reset for subscribers during the holiday period.
