@@ -322,14 +322,13 @@ def sync_docs_index():
 
     section_html, modals_html, whitepapers, dispatches = generate_publications_html()
 
-    # 1. Replace the #whitepapers section
-    # Matches <section class="container lazy-reveal" id="whitepapers"> ... </section>
-    pattern = r'<section class="container lazy-reveal" id="whitepapers">[\s\S]*?</section>'
+    # 1. Replace any existing #whitepapers section (regardless of extra classes/styles)
+    pattern = r'<section[^>]*id="whitepapers"[^>]*>[\s\S]*?</section>'
     if re.search(pattern, html):
-        html = re.sub(pattern, section_html.strip(), html)
-        print("[+] Replaced existing #whitepapers section.")
+        html = re.sub(pattern, "", html)
+        html = html.replace("</main>", f"{section_html.strip()}\n  </main>")
+        print("[+] Replaced existing #whitepapers section cleanly (no duplicates).")
     else:
-        # Fallback: insert before </main>
         html = html.replace("</main>", f"{section_html.strip()}\n  </main>")
         print("[+] Inserted #whitepapers section before </main>.")
 
