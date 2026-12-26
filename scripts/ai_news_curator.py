@@ -483,7 +483,7 @@ image_url: "{raw_url}"
             sys.path.insert(0, os.path.join(PROJECT_ROOT, "my_account"))
             from buffer_publisher import schedule_buffer_post
             for post_key, due_at, body, raw_url in created:
-                res = schedule_buffer_post(text=body, due_at=due_at, image_url=raw_url)
+                res = schedule_buffer_post(post_text=body, due_at=due_at, image_url=raw_url)
                 print(f"[+] Buffer schedule result for {post_key}: {res}")
         except Exception as e:
             print(f"[!] Buffer scheduling skipped/error: {e}")
