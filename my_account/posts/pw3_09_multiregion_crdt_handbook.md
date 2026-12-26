@@ -2,10 +2,11 @@
 title: "Multi-Region Data Topologies & CRDTs Field Manual (6 Pages)"
 pillar: "Cloud FinOps & Distributed Data"
 slot: "2026-12-19T11:00:00.000Z"
-status: "scheduled"
+status: "published"
 buffer_post_id: "6b096fae658222306c0c9772"
 document_pdf: "MultiRegion_Data_Topologies_CRDTs_Handwritten_Handbook.pdf"
 document_cover: "MultiRegion_Data_Topologies_CRDTs_Handwritten_Handbook_cover.png"
+published_at: "2026-12-19T11:00:00.000Z"
 ---
 
 Synchronous cross-continent consensus guarantees high latency. You cannot beat the speed of light.

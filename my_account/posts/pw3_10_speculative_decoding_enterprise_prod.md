@@ -2,8 +2,9 @@
 title: "Speculative Decoding in Enterprise Production: Cutting 70B Latency by 64%"
 pillar: "Production AI & Harness Architecture"
 slot: "2026-12-22T03:00:00.000Z"
-status: "scheduled"
+status: "published"
 buffer_post_id: "6b096fb0062ed764a80fe5f7"
+published_at: "2026-12-22T03:00:00.000Z"
 ---
 
 Generating text from a 70B parameter LLM is not compute-bound; it is severely memory-bandwidth bound.

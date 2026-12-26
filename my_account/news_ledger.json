@@ -4,13 +4,36 @@
     "https://openai.com/gpt-6-3-astra",
     "https://modelcontextprotocol.io/specification",
     "https://huggingface.co/deepseek-v4-1-flash",
-    "https://huggingface.co/qwen4-35b-a3b"
+    "https://huggingface.co/qwen4-35b-a3b",
+    "https://simonwillison.net/2026/Dec/21/claude-5-6",
+    "https://arxiv.org/abs/2612.41450v1",
+    "https://simonwillison.net/2026/Dec/22/llm-anthropic",
+    "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "https://arxiv.org/abs/2612.41437v1",
+    "https://simonwillison.net/2026/Dec/21/artificial-analysis",
+    "https://openai.com/index/next-generation-game-development",
+    "https://openai.com/index/human-oversight-of-ai-research",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+    "https://arxiv.org/abs/2612.41454v1"
   ],
-  "seen_title_hashes": [],
+  "seen_title_hashes": [
+    "c7d87ff4b326beae15040a12759201ebe4743bf6fe4ab38ffde3c47781e6a83d",
+    "75863071c2ad81708ec2581194b3ad6f98d01f5eaec15c6248ba3871c0e827c0",
+    "d831b10fbcbd121b494f2571fc095a9072ebf4f52b2e5960d5792e8abd77ee50",
+    "a8f344803d7ce70b236ec2ab358700e90b992df90f3987a2f0bc029ef4cfe72f",
+    "f6e1a327e26a6df15d85dc4103d0a134c9667551ffebdf212925077fd55c80e4",
+    "de58eb3cdef91f6fdfd7d4b42f2a2a29f99209a17fbdf33502c59c0e6f4369d3",
+    "009bd9c1d0bcaed22c351fe413bf0551d6c9186abfcfaed1d9150e9a1e611101",
+    "e3bd20e8cefec2c99520111f25f6953f948d397873c7a83621769e71b36bd630",
+    "a670846abbf686d4ba584c3fcdbf2b35b3e2eb4f6b9fb7e5e80bc54bec79f0a4",
+    "24f621ae6c33f0a1c013ac240c84ef4790c437b6c21e57f7dadd457f7d92e3b8",
+    "f0a169596a6df2ded7356e22b3e99d80c172c326e71188d15d9c01160ee7abf0"
+  ],
   "generated_posts": [
     {
       "post_key": "news_20261229_opus56_vs_55",
-      "title": "Claude Opus 5.6 vs Opus 5.5: Same $4/$20 Price, +26pt Coding Leap — And the Routing Trap",
+      "title": "Claude Opus 5.6 vs Opus 5.5: Same $4/$20 Price, +26pt Coding Leap \u2014 And the Routing Trap",
       "scheduled_at": "2026-12-29T03:00:00.000Z"
     },
     {
@@ -37,6 +60,94 @@
       "post_key": "news_20270109_harness_engineering_blueprint",
       "title": "Why Harness Engineering Tripled Agent Benchmark Scores on the Exact Same Base Model",
       "scheduled_at": "2027-01-09T11:00:00.000Z"
+    },
+    {
+      "post_key": "auto_news_20261226_anthropic-claude-5-6-sonnet-opus-analysi",
+      "title": "Anthropic 5.6 Sonnet & Opus: Capabilities vs Access Restrictions",
+      "source": "Simon Willison",
+      "source_url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "scheduled_at": "2026-12-29T03:00:00.000Z",
+      "created_at": "2026-12-26T08:33:20.348808+00:00"
+    },
+    {
+      "post_key": "auto_news_20261226_rsi-bench-agent-harnesses",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "source": "arXiv AI/CL",
+      "source_url": "https://arxiv.org/abs/2612.41450v1",
+      "scheduled_at": "2026-12-29T03:00:00.000Z",
+      "created_at": "2026-12-26T08:33:22.623093+00:00"
+    },
+    {
+      "post_key": "auto_news_20261226_llm-anthropic-032-version-bump",
+      "title": "Handling Model Version Bumps in LLM Plugins",
+      "source": "Simon Willison",
+      "source_url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "scheduled_at": "2026-12-29T03:00:00.000Z",
+      "created_at": "2026-12-26T08:33:25.274287+00:00"
+    },
+    {
+      "post_key": "auto_news_20261226_managing-unscripted-agent-interactions",
+      "title": "Managing Unscripted Agent Interactions and Alignment Risks",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "scheduled_at": "2026-12-29T03:00:00.000Z",
+      "created_at": "2026-12-26T08:33:29.650903+00:00"
+    },
+    {
+      "post_key": "auto_news_20261226_gpt-62-cyber-daybreak",
+      "title": "GPT-6.2 Cyber: Vulnerability Research & Reverse Engineering in Daybreak",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "scheduled_at": "2026-12-29T03:00:00.000Z",
+      "created_at": "2026-12-26T08:33:31.866303+00:00"
+    },
+    {
+      "post_key": "auto_news_20261226_rua-r1-heterogeneous-simulators-rl",
+      "title": "Scaling Robot-Use Agents via Heterogeneous RL Simulators",
+      "source": "arXiv AI/CL",
+      "source_url": "https://arxiv.org/abs/2612.41437v1",
+      "scheduled_at": "2026-12-29T03:00:00.000Z",
+      "created_at": "2026-12-26T08:33:34.068608+00:00"
+    },
+    {
+      "post_key": "auto_news_20261226_claude-opus-5-6-artificial-analysis",
+      "title": "Claude Opus 5.6 Benchmarking: Intelligence vs. Cost",
+      "source": "Simon Willison",
+      "source_url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "scheduled_at": "2026-12-29T03:00:00.000Z",
+      "created_at": "2026-12-26T08:33:36.320416+00:00"
+    },
+    {
+      "post_key": "auto_news_20261226_gpt-ada-game-development-analysis",
+      "title": "Prototyping Interactive Worlds with GPT-Ada",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/next-generation-game-development",
+      "scheduled_at": "2026-12-29T03:00:00.000Z",
+      "created_at": "2026-12-26T08:33:38.821663+00:00"
+    },
+    {
+      "post_key": "auto_news_20261226_human-oversight-agent-mediated-ai-resear",
+      "title": "Measuring Human Oversight in Agent-Mediated AI Research",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/human-oversight-of-ai-research",
+      "scheduled_at": "2026-12-29T03:00:00.000Z",
+      "created_at": "2026-12-26T08:33:41.493809+00:00"
+    },
+    {
+      "post_key": "auto_news_20261226_gemini-titanium-cyber-defense",
+      "title": "Frontier Cyber Defense Architectures with Gemini Titanium",
+      "source": "Google AI Blog",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "scheduled_at": "2026-12-29T03:00:00.000Z",
+      "created_at": "2026-12-26T08:33:43.745862+00:00"
+    },
+    {
+      "post_key": "auto_news_20261226_wam-beats-vla-controlled-comparison",
+      "title": "Controlled Benchmark: World Action Models vs Vision-Language-Action",
+      "source": "arXiv AI/CL",
+      "source_url": "https://arxiv.org/abs/2612.41454v1",
+      "scheduled_at": "2026-12-29T03:00:00.000Z",
+      "created_at": "2026-12-26T08:33:46.037762+00:00"
     }
   ]
 }

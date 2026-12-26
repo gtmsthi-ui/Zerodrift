@@ -14,3 +14,7 @@
 - **[2026-10-28 07:53]** Why Naive AEM Dispatcher Invalidation Kills TTFB: The 3-Layer Cache Hierarchy (`AEM & Enterprise Web Architecture`) | Score: 77.6 PASS | File: `09b_wednesday_aem.md`
 - **[2026-11-04 08:32]** Why 70% of Legacy AEM Codebases Fail Their First Cloud Manager Pipeline (`AEM Cloud Service & Modernization`) | Score: 85.0 PASS | File: `14_wednesday_aem_cloud_migrat.md`
 - **[2026-11-11 08:47]** Why We Built an Offline-First Technical Architecture RAG with Zero Cloud Tokens (`Practical AI Systems Architecture`) | Score: 85.0 PASS | File: `15_wednesday_aem_offline_loca.md`
+- **[2026-12-26 08:33]** Speculative Decoding in Enterprise Production: Cutting 70B Latency by 64% (`Production AI & Harness Architecture`) | Score: 75.0 PASS | File: `pw3_10_speculative_decoding_enterprise_prod.md`
+- **[2026-12-26 08:33]** Multi-Region Data Topologies & CRDTs Field Manual (6 Pages) (`Cloud FinOps & Distributed Data`) | Score: 75.0 PASS | File: `pw3_09_multiregion_crdt_handbook.md`
+- **[2026-12-26 08:33]** When Hybrid Search Hurts You: The BM25 Keyword Noise Trap (`Production AI & Harness Architecture`) | Score: 75.0 PASS | File: `pw3_08_when_hybrid_search_hurts_rag.md`
+- **[2026-12-26 08:33]** Why Tokenization Breaks Numbers, Code, and Non-English Text (`Production AI & Harness Architecture`) | Score: 75.0 PASS | File: `pw3_07_why_tokenization_breaks_numbers_and_code.md`

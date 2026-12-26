@@ -2,8 +2,9 @@
 title: "When Hybrid Search Hurts You: The BM25 Keyword Noise Trap"
 pillar: "Production AI & Harness Architecture"
 slot: "2026-12-17T03:00:00.000Z"
-status: "scheduled"
+status: "published"
 buffer_post_id: "6b096fac049983dcfbb6b3b4"
+published_at: "2026-12-17T03:00:00.000Z"
 ---
 
 Hybrid search (combining dense vector embeddings with sparse BM25 keyword search) is widely recommended as best practice.

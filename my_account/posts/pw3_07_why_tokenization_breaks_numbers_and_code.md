@@ -2,8 +2,9 @@
 title: "Why Tokenization Breaks Numbers, Code, and Non-English Text"
 pillar: "Production AI & Harness Architecture"
 slot: "2026-12-15T03:00:00.000Z"
-status: "scheduled"
+status: "published"
 buffer_post_id: "6b096fab776ce21276134e1c"
+published_at: "2026-12-15T03:00:00.000Z"
 ---
 
 Why can a 400B parameter model write poetry and pass the bar exam, but fail to reverse a 5-digit number or compare 9.11 and 9.9?
