@@ -4,12 +4,13 @@ title: "Claude Opus 5.6 Benchmarking: Intelligence vs. Cost"
 pillar: "Production AI & Harness Architecture"
 slot: "2026-12-29T03:00:00.000Z"
 day: "Tuesday"
-status: "queued"
+status: "published"
 format: "image"
 source_name: "Simon Willison"
 source_url: "https://simonwillison.net/2026/Dec/21/artificial-analysis/"
 image: "my_account/assets/auto_news_20261226_claude-opus-5-6-artificial-analysis_card.png"
 image_url: "https://raw.githubusercontent.com/gtmsthi-ui/Zerodrift/main/my_account/assets/auto_news_20261226_claude-opus-5-6-artificial-analysis_card.png"
+published_at: "2026-12-27T08:23:15.833884Z"
 ---
 
 Anthropic's release of Claude Opus 5.6 and Claude Sonnet 5.6 introduces significant shifts in production efficiency, with Opus 5.6 claiming the top spot on the Artificial Analysis Intelligence Index. 
