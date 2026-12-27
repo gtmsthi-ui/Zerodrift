@@ -390,6 +390,36 @@
     "line": 60
   },
   {
+    "file": "17_late_2026_ai_aem_leadership_briefing.md",
+    "section": "Late-2026 Architecture Briefing: Frontie (Part 1)",
+    "content": "Late-2026 Architecture Briefing: Frontier Models, Edge Web Reliability & Staff+ ROI Production engineering at the close of 2026 is no longer constrained by raw model capability. It is constrained by inference unit economics, transport reliability, edge cache hygiene, and whether organizations redesign their workflows. This edition brings together three lenses every Staff+ architect needs to balance heading into Q1 2027: ---",
+    "line": 12
+  },
+  {
+    "file": "17_late_2026_ai_aem_leadership_briefing.md",
+    "section": "1. AI Frontier Reality Check (Dec 2026 Releases)",
+    "content": "1. AI Frontier Reality Check (Dec 2026 Releases) Across December 2026, major labs kept headline API rates flat while raising reasoning and coding ceilings: - Claude Opus 5.6 vs. Opus 5.5: Same $4 in / $20 out per 1M tokens ($0.20 cached). Artificial Analysis Index moved from 55 to 65, FrontierCode 2.0 jumped from ~31% to 56%–57.6%, and BenchCAD 2.1 gained +26.1 points. Key migration trap: CB-2 classifier fallbacks can auto-route sensitive domains",
+    "line": 24
+  },
+  {
+    "file": "17_late_2026_ai_aem_leadership_briefing.md",
+    "section": "2. AEM & Enterprise Web Reliability (Sub-100ms Edge Platforms)",
+    "content": "2. AEM & Enterprise Web Reliability (Sub-100ms Edge Platforms) While teams invest heavily in AI copilots, public enterprise web platforms still lose revenue to preventable edge cache misconfigurations: - Dispatcher Invalidation Hygiene: On Adobe Experience Manager (AEM), keep /statfileslevel tuned to 2+ and enable /gracePeriod 2 so authoring bursts do not flush the entire cache tree simultaneously. - AEM Edge Delivery Services (EDS): Decoupling c",
+    "line": 36
+  },
+  {
+    "file": "17_late_2026_ai_aem_leadership_briefing.md",
+    "section": "3. Staff+ Technical Leadership: Closing the 37% EBIT Gap",
+    "content": "3. Staff+ Technical Leadership: Closing the 37% EBIT Gap Late-2026 enterprise studies (McKinsey, PwC, MIT IDE, Datadog telemetry) show a stark split: - 88%–90% of large enterprises use AI in at least one function. - ~80% of employees report personal productivity gains. - Yet only ~40% move more than half of pilots into production, 89% throttle use cases due to token spend, and only 37% report measurable EBIT lift. The differentiator is never a ma",
+    "line": 48
+  },
+  {
+    "file": "17_late_2026_ai_aem_leadership_briefing.md",
+    "section": "Primary References",
+    "content": "Primary References - Anthropic Claude Opus 5.6 release documentation & benchmarks (Dec 2026) - OpenAI GPT-6.3 Astra API rate card & release notes (Dec 2026) - Model Context Protocol Specification — Streamable HTTP Transport (https://modelcontextprotocol.io/specification) - Adobe Experience Manager Dispatcher & Edge Delivery Services docs (https://www.aem.live/docs/) - McKinsey State of AI 2026, PwC India AI Index 2026, MIT IDE Research, Datadog S",
+    "line": 60
+  },
+  {
     "file": "edition_02_aem_systems_field_manual.md",
     "section": "edition_02_aem_systems_field_manual.md (Part 1)",
     "content": "The AEM & Systems Reliability Field Manual (Issue 2) Architecting Deterministic Content Topologies & In-Browser Intelligence By Gautam Sethi · AEM Tech Lead & Systems Architect · October 28, 2026 --- Executive Overview Over the past five years architecting Adobe Experience Manager platforms across global enterprises, one consistent pattern emerges: over 80% of critical production incidents are not caused by complex Java backend code or database d",
@@ -585,6 +615,78 @@
     "file": "auto_news_20261226_wam-beats-vla-controlled-comparison.md",
     "section": "Controlled Benchmark: World Action Model (Part 1)",
     "content": "Evaluating robotic policies has long suffered from confounding variables across pretrained backbones, action experts, and training datasets. A recent controlled comparison on arXiv (arXiv:2612.41454v1) isolates these architectures by evaluating two models of comparable scale trained on identical robot demonstrations and schedules. The comparison matches Qwen3-VL-8B against Wan2.2-TI2V-5B (featuring a frozen 5.7B UMT5-XXL text encoder). Each backb",
+    "line": 12
+  },
+  {
+    "file": "auto_news_20261227_aem-edge-delivery-dispatcher-cache-tunin.md",
+    "section": "AEM Dispatcher Cache Tuning & Edge Deliv (Part 1)",
+    "content": "Enterprise AEM architectures often suffer from cache-flush storms during high-frequency authoring bursts. Monolithic JCR rendering paths frequently miss strict Core Web Vitals SLAs, pushing LCP past acceptable thresholds. To stabilize origin load and hit sub-100ms LCP baselines, teams are migrating heavy rendering pipelines to vanilla Edge Delivery Services (EDS) blocks while systematically tuning Dispatcher parameters. Implementation blueprint f",
+    "line": 12
+  },
+  {
+    "file": "auto_news_20261227_agentic-control-microduck-isaac-sim-jets.md",
+    "section": "Agentic Control of Microduck in Isaac Si (Part 1)",
+    "content": "Edge robotics architectures face persistent hurdles when translating high-level natural language prompts into deterministic robotic execution loops on resource-constrained hardware. A recent integration from Hugging Face and NVIDIA explores this pipeline by pairing prompt-to-action workflows with Isaac Sim and the Jetson Orin Nano controlling the Microduck hardware platform. From a systems architecture standpoint, bridging large language models w",
+    "line": 12
+  },
+  {
+    "file": "auto_news_20261227_architecting-intelligent-ui-chatgpt.md",
+    "section": "Architecting Intelligent UI in ChatGPT (Part 1)",
+    "content": "OpenAI's recent breakdown of their Intelligent UI architecture in ChatGPT details a shift away from rigid chat interfaces toward dynamic, context-aware interaction patterns. Building this required four core components: a new response format, a server-side compiler, a client runtime, and platform-native renderers. From a systems design perspective, moving from static markdown streaming to a structured response format reduces client-side parsing am",
+    "line": 12
+  },
+  {
+    "file": "auto_news_20261227_gpt-63-astra-financial-services-analysis.md",
+    "section": "Scaling Financial AI: Evaluating GPT-6.3 (Part 1)",
+    "content": "Upgrading production financial workloads requires rigorous evaluation of reasoning improvements and data grounding. The release of ChatGPT for Financial Services powered by GPT-6.3 Astra brings targeted upgrades: stronger financial reasoning, enhanced financial search capabilities, native company screening tools, and expanded financial data access. From an architectural standpoint, deploying these capabilities demands distinct engineering conside",
+    "line": 12
+  },
+  {
+    "file": "auto_news_20261227_gpt-ada-physics-simulations.md",
+    "section": "GPT-Ada in Physics: Scaling Model Simula (Part 1)",
+    "content": "Recent physics preprints detail how GPT-Ada assisted researchers in modeling an accelerating universe and advancing real-time simulations of the Standard Model. This marks a shift from general-purpose text generation to domain-specific scientific calculation support. Architectural Analysis: - Baseline Approach: Manual mathematical derivations, approximation models, and legacy compute pipelines with high latency for complex physical simulations. -",
+    "line": 12
+  },
+  {
+    "file": "auto_news_20261227_hebbia-gpt-6-3-astra-analysis.md",
+    "section": "Hebbia cuts inference steps by 40% using (Part 1)",
+    "content": "Complex financial deal workflows demand iterative reasoning across thousands of unstructured data points. When dealing with multi-step analytical pipelines, execution overhead directly impacts latency and token cost. OpenAI customer story data shows that Hebbia, utilizing GPT-6.3 Astra, achieved correct answers in 40% fewer steps compared to previous baseline models. For financial engineering teams, reducing execution steps means lower API expend",
+    "line": 12
+  },
+  {
+    "file": "auto_news_20261227_looped-weight-space-programming.md",
+    "section": "Looped Weight-Space Programming for Algo (Part 1)",
+    "content": "Standard LLM text generation hits severe bottlenecks when executing multi-step algorithmic reasoning directly. A new approach called Looped Weight-Space Programming bypasses traditional inference limits by having an LLM write a single execution step directly into the weights of a model block. Instead of relying on prompt chains or raw token output, a looped transformer architecture repeats this exact block for as many iterations as the input requ",
+    "line": 12
+  },
+  {
+    "file": "auto_news_20261227_molmo3-vllm-segmentation-pointing.md",
+    "section": "Adding Segmentation and Pointing to vLLM (Part 1)",
+    "content": "Integrating vision-language models into high-throughput inference serving engines requires expanding beyond standard token generation pipelines. The recent integration of segmentation and text-free pointing support for Molmo 3 inside vLLM addresses this exact architectural gap, enabling native visual output handling without external dependencies. Historically, deploying specialized spatial models meant managing disjointed post-processing pipeline",
+    "line": 12
+  },
+  {
+    "file": "auto_news_20261227_openai-safety-cases-update.md",
+    "section": "Engineering Safety Cases for Frontier AI (Part 1)",
+    "content": "OpenAI has outlined how its engineering teams use safety cases to govern decisions on when to start or pause model training runs. Rather than relying on ad-hoc reviews, this framework forces teams to systematically evaluate alignment, containment, and runtime monitoring before committing substantial compute resources to frontier models. For systems architects operating large-scale ML infrastructure, formalizing safety checkpoints introduces predi",
+    "line": 12
+  },
+  {
+    "file": "auto_news_20261227_openai-voyager-engineering-analysis.md",
+    "section": "OpenAI Voyager: Enterprise Access to Nex (Part 1)",
+    "content": "OpenAI Voyager has been introduced as a structured program to grant enterprises and researchers direct access to next-generation AI capabilities aimed at solving longstanding technical bottlenecks. When evaluating access programs for advanced model tiers, engineering teams must shift focus from standard baseline benchmarks to deterministic evaluation suites tailored for domain-specific workloads. Because performance metrics are absent from the in",
+    "line": 12
+  },
+  {
+    "file": "auto_news_20261227_staff-plus-architecture-governance-adrs.md",
+    "section": "Scaling Staff+ Architecture Governance v (Part 1)",
+    "content": "Scaling distributed systems without architectural drift requires rigorous documentation and feedback loops. Traditional design docs decay into outdated artifacts, while unmonitored technical debt silently erodes production velocity. To enforce engineering standards at scale, teams must adopt explicit structural practices: 1. Architecture Decision Records (ADRs): Mandate that every significant technical choice records not just the selected path, b",
+    "line": 12
+  },
+  {
+    "file": "auto_news_20261227_tokenizers-v1-release-analysis.md",
+    "section": "tokenizers v1.0.0 Architecture Analysis (Part 1)",
+    "content": "Hugging Face has released tokenizers v1.0.0, focusing on core improvements in speed, correctness, and cross-platform consistency. For production inference pipelines, tokenization is frequently an unoptimized serialization bottleneck that sits ahead of the hardware accelerator. When migrating core text processing to v1.0.0, engineering teams should evaluate throughput changes using application-specific payload distributions. Because the release em",
     "line": 12
   },
   {

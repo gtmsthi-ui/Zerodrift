@@ -15,7 +15,19 @@
     "https://openai.com/index/next-generation-game-development",
     "https://openai.com/index/human-oversight-of-ai-research",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
-    "https://arxiv.org/abs/2612.41454v1"
+    "https://arxiv.org/abs/2612.41454v1",
+    "https://www.aem.live/docs/eds-week-2026-51",
+    "https://sre.google/sre-book/leadership-week-2026-51",
+    "https://arxiv.org/abs/2612.41432v1",
+    "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "https://huggingface.co/blog/tokenizers-v1-release",
+    "https://openai.com/index/chatgpt-financial-services-updates",
+    "https://openai.com/index/openai-safety-cases-update",
+    "https://openai.com/index/voyager",
+    "https://openai.com/index/gpt-ada-physics",
+    "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "https://openai.com/index/how-we-built-intelligent-ui"
   ],
   "seen_title_hashes": [
     "c7d87ff4b326beae15040a12759201ebe4743bf6fe4ab38ffde3c47781e6a83d",
@@ -28,7 +40,19 @@
     "e3bd20e8cefec2c99520111f25f6953f948d397873c7a83621769e71b36bd630",
     "a670846abbf686d4ba584c3fcdbf2b35b3e2eb4f6b9fb7e5e80bc54bec79f0a4",
     "24f621ae6c33f0a1c013ac240c84ef4790c437b6c21e57f7dadd457f7d92e3b8",
-    "f0a169596a6df2ded7356e22b3e99d80c172c326e71188d15d9c01160ee7abf0"
+    "f0a169596a6df2ded7356e22b3e99d80c172c326e71188d15d9c01160ee7abf0",
+    "86ad41f75af0ccd2206df6abb986a0c0a5f78a49807a48b1acc5a435caecd770",
+    "ec60521377c9621b68076da9a623eb74e442cc16121bf585f3c80763cb823199",
+    "497950b50b729ed4c4212dc2b142a754058791df093802a66c51ab5c7f656b08",
+    "55313e757ceea70a531d51e7b00a1f8164e18bf3b2151287a58963832f7c3e94",
+    "2a12cafdd0a4bf200cdd2bab555949e1fe34c0ff45320b0deebe1abb0724676f",
+    "f72bfb59f260d4ef3f8cd6653105fb46ce7d2ec5219b4f83bdab957185e9ff6a",
+    "0f0f4785b083d1acc892ef810f70de4d2f76e6d0060ef92aec203a1b1e446685",
+    "35c556dcdba99d6bde60cfc666eebd08311f1d85d374ef96712dd99716321dee",
+    "6c6fcabc38b2c02181718336ecf9ba29701912d6d104d4ebb5bc042a1a20285a",
+    "99eb55ace626f680cecb3d0b0582d27584a5d37ed75f0e445c3a2fe87039721d",
+    "42b0ce2d92a060be55fcd7c89287a064fb5bb0589d84ca407002274638585c28",
+    "74b32089a32471ab7e16347d41c48779b34a383ba7dfef1e9216f22d1aac3f24"
   ],
   "generated_posts": [
     {
@@ -148,6 +172,102 @@
       "source_url": "https://arxiv.org/abs/2612.41454v1",
       "scheduled_at": "2026-12-29T03:00:00.000Z",
       "created_at": "2026-12-26T08:33:46.037762+00:00"
+    },
+    {
+      "post_key": "auto_news_20261227_aem-edge-delivery-dispatcher-cache-tunin",
+      "title": "AEM Dispatcher Cache Tuning & Edge Delivery Architecture",
+      "source": "Adobe Experience League & aem.live",
+      "source_url": "https://www.aem.live/docs/",
+      "scheduled_at": "2026-12-29T03:00:00.000Z",
+      "created_at": "2026-12-27T08:22:32.435259+00:00"
+    },
+    {
+      "post_key": "auto_news_20261227_staff-plus-architecture-governance-adrs",
+      "title": "Scaling Staff+ Architecture Governance via ADRs and Postmortems",
+      "source": "Google SRE Book & AWS Builders' Library",
+      "source_url": "https://sre.google/sre-book/table-of-contents/",
+      "scheduled_at": "2026-12-29T03:00:00.000Z",
+      "created_at": "2026-12-27T08:22:34.996253+00:00"
+    },
+    {
+      "post_key": "auto_news_20261227_looped-weight-space-programming",
+      "title": "Looped Weight-Space Programming for Algorithmic Reasoning",
+      "source": "arXiv AI/CL",
+      "source_url": "https://arxiv.org/abs/2612.41432v1",
+      "scheduled_at": "2026-12-29T03:00:00.000Z",
+      "created_at": "2026-12-27T08:22:39.030212+00:00"
+    },
+    {
+      "post_key": "auto_news_20261227_agentic-control-microduck-isaac-sim-jets",
+      "title": "Agentic Control of Microduck in Isaac Sim & Jetson Orin Nano",
+      "source": "Hugging Face Blog",
+      "source_url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "scheduled_at": "2026-12-29T03:00:00.000Z",
+      "created_at": "2026-12-27T08:22:42.980087+00:00"
+    },
+    {
+      "post_key": "auto_news_20261227_molmo3-vllm-segmentation-pointing",
+      "title": "Adding Segmentation and Pointing to vLLM for Molmo 3",
+      "source": "Hugging Face Blog",
+      "source_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "scheduled_at": "2026-12-29T03:00:00.000Z",
+      "created_at": "2026-12-27T08:22:46.930171+00:00"
+    },
+    {
+      "post_key": "auto_news_20261227_tokenizers-v1-release-analysis",
+      "title": "tokenizers v1.0.0 Architecture Analysis",
+      "source": "Hugging Face Blog",
+      "source_url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "scheduled_at": "2026-12-29T03:00:00.000Z",
+      "created_at": "2026-12-27T08:22:50.609552+00:00"
+    },
+    {
+      "post_key": "auto_news_20261227_gpt-63-astra-financial-services-analysis",
+      "title": "Scaling Financial AI: Evaluating GPT-6.3 Astra for Enterprise Workflows",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "scheduled_at": "2026-12-29T03:00:00.000Z",
+      "created_at": "2026-12-27T08:22:53.259333+00:00"
+    },
+    {
+      "post_key": "auto_news_20261227_openai-safety-cases-update",
+      "title": "Engineering Safety Cases for Frontier AI Training Runs",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/openai-safety-cases-update",
+      "scheduled_at": "2026-12-29T03:00:00.000Z",
+      "created_at": "2026-12-27T08:22:57.731756+00:00"
+    },
+    {
+      "post_key": "auto_news_20261227_openai-voyager-engineering-analysis",
+      "title": "OpenAI Voyager: Enterprise Access to Next-Gen AI Capabilities",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/voyager",
+      "scheduled_at": "2026-12-29T03:00:00.000Z",
+      "created_at": "2026-12-27T08:23:00.960137+00:00"
+    },
+    {
+      "post_key": "auto_news_20261227_gpt-ada-physics-simulations",
+      "title": "GPT-Ada in Physics: Scaling Model Simulations",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/gpt-ada-physics",
+      "scheduled_at": "2026-12-29T03:00:00.000Z",
+      "created_at": "2026-12-27T08:23:05.380244+00:00"
+    },
+    {
+      "post_key": "auto_news_20261227_hebbia-gpt-6-3-astra-analysis",
+      "title": "Hebbia cuts inference steps by 40% using GPT-6.3 Astra",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "scheduled_at": "2026-12-29T03:00:00.000Z",
+      "created_at": "2026-12-27T08:23:08.220726+00:00"
+    },
+    {
+      "post_key": "auto_news_20261227_architecting-intelligent-ui-chatgpt",
+      "title": "Architecting Intelligent UI in ChatGPT",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "scheduled_at": "2026-12-29T03:00:00.000Z",
+      "created_at": "2026-12-27T08:23:10.624134+00:00"
     }
   ]
 }
